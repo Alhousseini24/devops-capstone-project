@@ -1,7 +1,14 @@
-# DevOps Capstone Template
+# devops-capstone-project
+
+[![Build Status](https://github.com/Alhousseini24/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)](https://github.com/Alhousseini24/devops-capstone-project/actions)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
+
+
+## Project description
+
+**devops-capstone-project** is the IBM DevOps Capstone Project. It implements a customer **Accounts microservice** for an e-commerce web site, with a REST API built with Python Flask and PostgreSQL that lets other microservices Create, Read, Update, Delete and List customer accounts. The project is planned with Agile sprints on a GitHub Kanban board, tested with TDD (nosetests), checked by a CI pipeline with GitHub Actions, secured with security headers and CORS, containerized with Docker, deployed to Kubernetes/OpenShift and delivered by a Tekton CD pipeline.
 
 This repository contains the starter code for the project in [**IBM-CD0285EN-SkillsNetwork DevOps Capstone Project**](https://www.coursera.org/learn/devops-capstone-project?specialization=devops-and-software-engineering) which is part of the [**IBM DevOps and Software Engineering Professional Certificate**](https://www.coursera.org/professional-certificates/devops-and-software-engineering)
 
